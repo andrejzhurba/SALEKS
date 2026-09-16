@@ -43,3 +43,20 @@ document.querySelector('form').addEventListener('submit', (event) => {
   event.preventDefault();
   event.currentTarget.querySelector('button').textContent = 'ДЯКУЄМО!';
 });
+
+const certificateLightbox = document.querySelector('.certificate-lightbox');
+const certificateLightboxImage = certificateLightbox.querySelector('img');
+
+document.querySelectorAll('.certificate-item').forEach((button) => {
+  button.addEventListener('click', () => {
+    const image = button.querySelector('img');
+    certificateLightboxImage.src = image.src;
+    certificateLightboxImage.alt = image.alt;
+    certificateLightbox.showModal();
+  });
+});
+
+certificateLightbox.querySelector('.certificate-lightbox__close').addEventListener('click', () => certificateLightbox.close());
+certificateLightbox.addEventListener('click', (event) => {
+  if (event.target === certificateLightbox) certificateLightbox.close();
+});
