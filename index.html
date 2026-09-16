@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Saleks Absolut - український виробник кондитерської продукції з 1995 року.">
+  <title>Saleks Absolut</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="Saleks, на головну">SALEKS</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span><span class="sr-only">Меню</span></button>
+    <nav id="main-nav" class="main-nav" aria-label="Головна навігація">
+      <a href="#brands">SALEKS</a><a href="#brands">D.E.M.I.</a><a href="#brands">D.E.M.I. classic</a><a href="#private-label">Privat Label</a>
+    </nav>
+    <div class="header-actions">
+      <a class="contact-pill" href="#contact">КОНТАКТИ</a>
+      <a class="social" href="#" aria-label="Instagram">◎</a><a class="social" href="#" aria-label="YouTube">▶</a><span class="flag" aria-label="Україна"></span>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title" class="sr-only">Солодкі моменти, що об’єднують</h1>
+      <img src="assets/hero.jpg" alt="Виробничий комплекс Saleks. Солодкі моменти, що об’єднують - створюємо смак, якому довіряють з 1995 року.">
+    </section>
+
+    <section class="stats" aria-label="Saleks у цифрах">
+      <article><strong>15</strong><span>РОКІВ<br>ДОСВІДУ</span></article>
+      <article><strong>300</strong><span>ЛЮДЕЙ<br>В КОМАНДІ</span></article>
+      <article><strong>35</strong><span>КРАЇН, В ЯКИХ<br>Є НАШІ ТОВАРИ</span></article>
+      <article><strong>60</strong><span>ВИДІВ<br>ПРОДУКЦІЇ</span></article>
+    </section>
+
+    <section class="about section-shell" aria-labelledby="about-title">
+      <div class="about-media">
+        <span class="about-label">SALEKS</span>
+        <img src="assets/factory-photo.jpg" alt="Виробнича лінія Saleks">
+        <img src="assets/employee-photo.jpg" alt="Працівниця кондитерського виробництва">
+      </div>
+      <div class="about-copy">
+        <h2 id="about-title">ТОВ «САЛЕКС АБСОЛЮТ»</h2>
+        <p>Засноване у 1995 році в місті Кременчук Полтавської області. На сьогоднішній день підприємство є сучасним виробничим комплексом, що займає площу більш ніж 20 000 квадратних метрів.</p>
+        <p>Підприємство випускає понад 150 найменувань високоякісних кондитерських виробів, виготовлених за унікальними технологіями і власними рецептами з використанням лише натуральних інгредієнтів.</p>
+      </div>
+      <div class="taste" aria-label="Saleks - enjoy the taste">
+        <svg class="taste-mark" viewBox="0 0 150 150" role="img" aria-label="Saleks">
+          <defs><path id="taste-ring" d="M 75,75 m -54,0 a 54,54 0 1,1 108,0 a 54,54 0 1,1 -108,0"/></defs>
+          <text class="taste-ring-text"><textPath href="#taste-ring" startOffset="0%" textLength="338" lengthAdjust="spacing">SALEKS · SALEKS · SALEKS · </textPath></text>
+          <text class="taste-letter" x="75" y="98" text-anchor="middle">S</text>
+        </svg>
+        <span>enjoy the taste</span>
+      </div>
+    </section>
+
+    <section id="brands" class="brands" aria-labelledby="brands-title">
+      <h2 id="brands-title">НАШІ БРЕНДИ</h2>
+      <div class="brand-logos">
+        <img src="assets/brand-logos.png" alt="Бренди Saleks, D.E.M.I. bright side та D.E.M.I. Bright Side">
+      </div>
+      <div class="promo-slider" data-slider>
+        <div class="promo-track">
+          <a class="promo-card promo-card--left promo-card--green" href="#contact"><img src="assets/salecks-banner-clean.jpg" alt="Продукція бренду Saleks"><span class="promo-button">ПЕРЕЙТИ <b aria-hidden="true">→</b></span></a>
+          <a class="promo-card promo-card--right promo-card--purple" href="#contact"><img src="assets/demi-banner-clean.jpg" alt="Продукція бренду D.E.M.I."><span class="promo-button">ПЕРЕЙТИ <b aria-hidden="true">→</b></span></a>
+          <a class="promo-card promo-card--left promo-card--brown" href="#contact"><img src="assets/classic-banner-clean.jpg" alt="Продукція D.E.M.I. classic"><span class="promo-button">ПЕРЕЙТИ <b aria-hidden="true">→</b></span></a>
+          <a id="private-label" class="promo-card promo-card--right promo-card--blue" href="#contact"><img src="assets/private-label-banner-clean.jpg" alt="Виробництво продукції під приватною торговою маркою"><span class="promo-button">ПЕРЕЙТИ <b aria-hidden="true">→</b></span></a>
+        </div>
+        <div class="slider-controls"><button type="button" data-prev aria-label="Попередній слайд">←</button><div class="slider-dots" aria-hidden="true"></div><button type="button" data-next aria-label="Наступний слайд">→</button></div>
+      </div>
+    </section>
+
+    <section class="production section-shell" aria-labelledby="production-title">
+      <h2 id="production-title">ТОВ «САЛЕКС АБСОЛЮТ»</h2>
+      <div class="production-grid">
+        <img src="assets/production.jpg" alt="Виставковий стенд Saleks">
+        <div><p>Використовує піддони єврозразка, які обов’язково мають сертифікат про фумігацію та термообробку.</p><p>Для швидкої доставки ми маємо власний автопарк - сучасні ізотермічні фургони дбайливо готують та обробляють безпечними для вашого здоров’я дезінфікуючими розчинами перед кожним завантаженням.</p><p><strong>Ми гарантуємо найвищу якість нашої продукції!<br>Ми працюємо для кожного з вас!</strong></p></div>
+      </div>
+      <h3>ТАКОЖ МИ АКТИВНО БЕРЕМО УЧАСТЬ<br>У СВІТОВИХ ВИСТАВКАХ</h3>
+    </section>
+
+    <section class="certificates section-shell" aria-labelledby="certificates-title">
+      <h2 id="certificates-title">НАШІ СЕРТИФІКАТИ</h2>
+      <div class="certificate-scroll" aria-label="Сертифікати Saleks Absolut">
+        <img src="assets/certificate-plma.jpg" alt="Сертифікат членства PLMA">
+        <img src="assets/certificate-ifs.jpg" alt="Сертифікат IFS Food">
+        <img src="assets/certificate-fda.jpg" alt="Сертифікат реєстрації FDA">
+        <img src="assets/certificate-halal.jpg" alt="Сертифікат Halal">
+      </div>
+    </section>
+
+    <section id="contact" class="contact section-shell" aria-labelledby="contact-title">
+      <div class="contact-form-wrap">
+        <h2 id="contact-title"><strong>Є ПИТАННЯ?</strong><br>З РАДІСТЮ ДАМО<br>ВІДПОВІДІ</h2>
+        <form>
+          <label>Ваше ім’я:<input type="text" name="name" autocomplete="name"></label>
+          <label>Назва компанії:<input type="text" name="company" autocomplete="organization"></label>
+          <label>E-mail:<input type="email" name="email" autocomplete="email"></label>
+          <label>Телефон<input type="tel" name="phone" autocomplete="tel"></label>
+          <label class="message">Ваше повідомлення:<textarea name="message" rows="3"></textarea></label>
+          <button type="submit">НАДІСЛАТИ</button>
+        </form>
+      </div>
+      <aside class="contact-card">
+        <img src="assets/contact-person.jpg" alt="Менеджер Saleks готова відповісти на ваші запитання">
+        <a href="tel:+380675303088">+380675303088</a><a href="mailto:sbyt@saleks.com">sbyt@saleks.com</a>
+        <address>Україна, 39627,<br>Полтавська обл., м. Кременчук,<br>пр-т Лесі Українки, 144</address>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><a class="footer-logo" href="#top">SAL<br>EKS</a><a class="contact-pill" href="#contact">ЗАДАТИ ПИТАННЯ</a><p>Напишіть нам, і ми з радістю відповімо</p></div>
+    <nav aria-label="Навігація у футері"><strong>Про компанію</strong><a href="#brands">SALEKS</a><a href="#brands">D.E.M.I.</a><a href="#brands">D.E.M.I. classic</a><a href="#private-label">PRIVAT LABEL</a></nav>
+    <div class="footer-contact"><a href="tel:+380675303088">+380675303088</a><address>Україна, 39627, Полтавська обл.,<br>м. Кременчук, пр-т Лесі Українки, 144</address></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
